@@ -230,10 +230,10 @@ scripts/mutation_check.py            # 变异检验脚本
 
 ### 许可证
 
-MIT（见 `pyproject.toml` 的 `license` 字段；仓库暂未附 `LICENSE` 文件）。
+MIT（见仓库根目录 `LICENSE` 文件，Copyright (c) 2026 新v学员 (xinvxueyuan)；`pyproject.toml` 的 `license` 字段同为 MIT）。
 
-> 说明：`pyproject.toml` 的 `license` 字段标为 MIT（沿用上游抽取来源 zhenxun_bot 的
-> `lottery` 插件的许可声明），但仓库根目录没有 `LICENSE` 文件。
+> 说明：MIT 沿用上游抽取来源 zhenxun_bot 的 `lottery` 插件的许可声明，
+> 已按该声明在仓库根目录补齐 `LICENSE` 全文。
 
 ### 相关仓库
 
