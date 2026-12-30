@@ -1,6 +1,6 @@
 [project]
 name = "nonebot-plugin-lottery"
-version = "0.1.0"
+version = "0.1.1"
 description = "抽奖（禁言小助手）：参与抽奖的群员会被随机禁言一段时间；超过上限的定时自动解禁"
 keywords = ["nonebot2", "nonebot", "bot", "lottery", "mute", "group-management"]
 readme = "README.md"
